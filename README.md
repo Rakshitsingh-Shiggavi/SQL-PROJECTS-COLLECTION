@@ -1,0 +1,1 @@
+SQL Data Analysis Projects using MySQL Workbench – Practice projects focusing on data cleaning, complex queries (JOINs, GROUP BY, subqueries), and report generation. Learnt SQL queries, database updates, and improved knowledge of database management systems.
